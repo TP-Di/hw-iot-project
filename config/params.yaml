@@ -1,0 +1,14 @@
+face_tracker:
+  ros__parameters:
+    frame_width:   1280
+    frame_height:  960
+    threshold:     0.5
+    nms_threshold: 0.4
+    kp:            0.03
+    min_delta_deg: 0.1
+    pan_dir:       -1        # flip to +1 if pan tracks backwards
+    tilt_dir:       1        # flip to -1 if tilt tracks backwards
+    angle_min:     -60.0
+    angle_max:      60.0
+    model_path:    /usr/share/hailo-models/scrfd_2.5g_h8l.hef
+    jpeg_quality:  80
